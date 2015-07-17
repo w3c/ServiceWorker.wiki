@@ -47,4 +47,6 @@ Call Alex Russell or ping in IRC if you're having difficulties or need assistanc
  * Security Issues
  * [Fallthrough-fetch (`navigator.connect()`, alternatives)](https://github.com/slightlyoff/ServiceWorker/issues/244)
  * Coordinated updates (multiple SWs sync'd to same version) & update-hold-back use-cases (mutual consent, PGP app signing)
- * [ADD YOUR ITEMS HERE]
+ * [No-fetch ServiceWorker optimization](https://github.com/slightlyoff/ServiceWorker/issues/718)
+ * Cross-browser compatibility and test upstreaming plan
+ * What's missing in v1 to achieve fastest loading with ServiceWorker?

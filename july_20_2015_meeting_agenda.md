@@ -26,8 +26,8 @@ Call Alex Russell or ping in IRC if you're having difficulties or need assistanc
 
     9:00 -  9:30: coffee, check-in, light breakfast
     9:30 - 10:00: agenda setting
-   10:00 - 12:00: working session; break likely between topics
-   12:00 -  1:00: lunch
+    10:00 - 12:00: working session; break likely between topics
+    12:00 -  1:00: lunch
     1:00 -  3:00: working session
     3:00 -  3:30: break (if the weather is good, perhaps a walk!)
     3:30 -  5:00: working session
@@ -45,12 +45,12 @@ Call Alex Russell or ping in IRC if you're having difficulties or need assistanc
 
 #### Agenda sketch (subject to change, please add your items!)
  
- * Working mode and meeting style
- * V1 Issue burn-down (which?)
- * What's missing in v1 to achieve fastest loading with ServiceWorker?
- * [Service-Worker-Max-Age](https://github.com/slightlyoff/ServiceWorker/issues/721)
- * [No-fetch ServiceWorker optimization](https://github.com/slightlyoff/ServiceWorker/issues/718)
+ * Unblock Apple & Microsoft
  * [Foreign fetch (`navigator.connect()`, alternatives)](https://wiki.whatwg.org/wiki/Foreign_Fetch)
  * Coordinated updates (multiple SWs sync'd to same version) & update-hold-back use-cases (mutual consent, PGP app signing)
+ * [No-fetch ServiceWorker optimization](https://github.com/slightlyoff/ServiceWorker/issues/718)
+ * [Service-Worker-Max-Age](https://github.com/slightlyoff/ServiceWorker/issues/721)
  * Cross-browser compatibility and test upstreaming plan
+ * What's missing in v1 to achieve fastest loading with ServiceWorker?
+ * V1 Issue burn-down (which?)
  * Security Issues (which?)

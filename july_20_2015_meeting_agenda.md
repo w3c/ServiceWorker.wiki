@@ -53,5 +53,5 @@ Call Alex Russell or ping in IRC if you're having difficulties or need assistanc
  * Integrations with other specs (e.g. naviagtion and CSP violation reports)
  * Cross-browser compatibility and test upstreaming plan
  * What's missing in v1 to achieve fastest loading with ServiceWorker?
- * V1 Issue burn-down (which?)
+ * [V1 Issue burn-down](https://github.com/slightlyoff/ServiceWorker/milestones/Version%201)
  * Security Issues (which?)

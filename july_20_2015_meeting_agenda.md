@@ -16,7 +16,7 @@
 
 [Registration Link](http://doodle.com/hqm3ga8pfepidy7r)
 
-When you arrive, please go to the 4th floor and register yourself at the front desk. A googler will be there to escort you to the Chrome Team area on the 5th floor of 2 Harrison Street (across the courtyard of the [Hills Brothers Building](http://noehill.com/sf/landmarks/sf157.asp)).
+When you arrive, please go to the 4th floor and register yourself at the front desk. A googler will be there to escort you to the 6th floor; we're meeting in a room named "Yancy's Saloon", directly accessible from the cafe area.
 
 Call Alex Russell or ping in IRC if you're having difficulties or need assistance. If you'd like to participate by phone or VC, we can arrange it (details TBD shortly).
 

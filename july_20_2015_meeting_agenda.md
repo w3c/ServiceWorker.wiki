@@ -45,12 +45,12 @@ Call Alex Russell or ping in IRC if you're having difficulties or need assistanc
 
 #### Agenda sketch (subject to change, please add your items!)
  
- * Unblock Apple & Microsoft
+ * Working mode and meeting style
+ * V1 Issue burn-down (which?)
+ * What's missing in v1 to achieve fastest loading with ServiceWorker?
+ * [Service-Worker-Max-Age](https://github.com/slightlyoff/ServiceWorker/issues/721)
+ * [No-fetch ServiceWorker optimization](https://github.com/slightlyoff/ServiceWorker/issues/718)
  * [Foreign fetch (`navigator.connect()`, alternatives)](https://wiki.whatwg.org/wiki/Foreign_Fetch)
  * Coordinated updates (multiple SWs sync'd to same version) & update-hold-back use-cases (mutual consent, PGP app signing)
- * [No-fetch ServiceWorker optimization](https://github.com/slightlyoff/ServiceWorker/issues/718)
- * [Service-Worker-Max-Age](https://github.com/slightlyoff/ServiceWorker/issues/721)
  * Cross-browser compatibility and test upstreaming plan
- * What's missing in v1 to achieve fastest loading with ServiceWorker?
- * V1 Issue burn-down (which?)
  * Security Issues (which?)

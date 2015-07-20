@@ -52,6 +52,7 @@ Call Alex Russell or ping in IRC if you're having difficulties or need assistanc
  * `postMessage` issues
  * [Foreign fetch (`navigator.connect()`, alternatives)](https://wiki.whatwg.org/wiki/Foreign_Fetch)
  * Coordinated updates (multiple SWs sync'd to same version) & update-hold-back use-cases (mutual consent, PGP app signing)
+ * Ability to create a service worker without going through installation life cycle.
  * [No-fetch ServiceWorker optimization](https://github.com/slightlyoff/ServiceWorker/issues/718)
  * [Service-Worker-Max-Age](https://github.com/slightlyoff/ServiceWorker/issues/721)
  * What's missing in v1 to achieve fastest loading with ServiceWorker?

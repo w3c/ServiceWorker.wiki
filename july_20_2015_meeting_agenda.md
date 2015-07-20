@@ -14,6 +14,9 @@
     CONTACT:
         Alex Russell <slightlyoff@google.com> (415-997-8885)
 
+    IRC:
+        #serviceworker on freenode
+
 [Registration Link](http://doodle.com/hqm3ga8pfepidy7r)
 
 When you arrive, please go to the 4th floor and register yourself at the front desk. A googler will be there to escort you to the 6th floor; we're meeting in a room named "Yancy's Saloon", directly accessible from the cafe area.

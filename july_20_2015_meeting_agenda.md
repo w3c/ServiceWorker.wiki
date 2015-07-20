@@ -45,6 +45,7 @@ Call Alex Russell or ping in IRC if you're having difficulties or need assistanc
 
 #### Agenda sketch (subject to change, please add your items!)
  
+ * Unblock Apple & Microsoft
  * [Foreign fetch (`navigator.connect()`, alternatives)](https://wiki.whatwg.org/wiki/Foreign_Fetch)
  * Coordinated updates (multiple SWs sync'd to same version) & update-hold-back use-cases (mutual consent, PGP app signing)
  * [No-fetch ServiceWorker optimization](https://github.com/slightlyoff/ServiceWorker/issues/718)

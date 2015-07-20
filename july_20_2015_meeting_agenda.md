@@ -15,7 +15,7 @@
         Alex Russell <slightlyoff@google.com> (415-997-8885)
 
     IRC:
-        (#serviceworker on freenode)[https://github.com/slightlyoff/ServiceWorker/wiki/july_20_2015_meeting_agenda]
+        [#serviceworker on freenode](https://github.com/slightlyoff/ServiceWorker/wiki/july_20_2015_meeting_agenda)
 
 [Registration Link](http://doodle.com/hqm3ga8pfepidy7r)
 

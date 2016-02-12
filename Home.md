@@ -1,3 +1,16 @@
 Welcome to the ServiceWorker wiki!
 
-[July 20th 2015 Ad Hoc F2F Meeting Agenda](july_20_2015_meeting_agenda)
+# F2F memos
+* April 7-8, 2014 at Mozilla, San Francisco
+    * There is an etherpad somewhere from this meeting...
+* July 20, 2015 at Google, San Francisco
+    * [July 20th 2015 Ad Hoc F2F Meeting Agenda](july_20_2015_meeting_agenda)
+    * https://blog.wanderview.com/blog/2015/07/28/service-worker-meeting-highlights/
+    * https://docs.google.com/document/d/1X5KvUxLjXS2kIWheYUzj6GOgwP2eGHj1cAuau-cn8sE/edit?usp=sharing
+* October 28, 2015 at TPAC, Hokkaido
+    * https://docs.google.com/document/d/1AyfTNw8TyOXPNP4nk1Y93XMqdTt6PTbeE39NyCP_J5M/edit
+* January 26, 2016 at Mozilla, San Francisco
+    * https://github.com/slightlyoff/ServiceWorker/issues/806
+    * https://lists.w3.org/Archives/Public/public-webapps/2016JanMar/0096.html
+* April 11-12, 2016 at Microsoft, Redmond
+    * https://github.com/w3c/WebPlatformWG/blob/gh-pages/meetings/11-12aprSW.md

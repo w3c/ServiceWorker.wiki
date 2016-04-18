@@ -14,3 +14,5 @@ Welcome to the ServiceWorker wiki!
     * https://lists.w3.org/Archives/Public/public-webapps/2016JanMar/0096.html
 * April 11-12, 2016 at Microsoft, Redmond
     * https://github.com/w3c/WebPlatformWG/blob/gh-pages/meetings/11-12aprSW.md
+    * https://lists.w3.org/Archives/Public/public-webapps/2016AprJun/0039.html
+    * https://lists.w3.org/Archives/Public/public-webapps/2016AprJun/0043.html

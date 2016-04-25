@@ -2,7 +2,7 @@ Welcome to the ServiceWorker wiki!
 
 # F2F memos
 * April 7-8, 2014 at Mozilla, San Francisco
-    * There is an etherpad somewhere from this meeting...
+    * https://old.etherpad-mozilla.org/serviceworker07apr
 * July 20, 2015 at Google, San Francisco
     * [July 20th 2015 Ad Hoc F2F Meeting Agenda](july_20_2015_meeting_agenda)
     * https://blog.wanderview.com/blog/2015/07/28/service-worker-meeting-highlights/

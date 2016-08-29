@@ -16,3 +16,6 @@ Welcome to the ServiceWorker wiki!
     * https://github.com/w3c/WebPlatformWG/blob/gh-pages/meetings/11-12aprSW.md
     * https://lists.w3.org/Archives/Public/public-webapps/2016AprJun/0039.html
     * https://lists.w3.org/Archives/Public/public-webapps/2016AprJun/0043.html
+* July 28-29, 2016 at Mozilla, Toronto
+    * https://gist.github.com/jakearchibald/c65009efa2ed9dbe3ad38f5fef5a4ef1
+    * https://jakearchibald.com/2016/service-worker-meeting-notes/

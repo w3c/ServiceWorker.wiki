@@ -19,10 +19,11 @@ Welcome to the ServiceWorker wiki!
 * July 28-29, 2016 at Mozilla, Toronto
     * https://gist.github.com/jakearchibald/c65009efa2ed9dbe3ad38f5fef5a4ef1
     * https://jakearchibald.com/2016/service-worker-meeting-notes/
-* ??, 2017 at Facebook, Tokyo
-* Nov 7, 2017 at TPAC, Burlingame
+* April 3-4, 2017 at Facebook, Tokyo
+    * https://github.com/w3c/ServiceWorker/issues/1053
+* November 7, 2017 at TPAC, Burlingame
     * https://github.com/w3c/ServiceWorker/issues/1206
-* Oct 25, 2018 at TPAC, Lyon
+* October 25, 2018 at TPAC, Lyon
     * https://github.com/w3c/ServiceWorker/issues/1303
     * https://www.w3.org/2018/10/25-serviceworker-minutes.html
     * https://www.w3.org/2018/10/25-serviceworker-irc
